@@ -1,8 +1,8 @@
-# Pegasus-Super-Lacak (Mock API)
+# Pegasus-Super-Lacak (Mock API dan Backdoor)
 
-Pegasus-Super-Lacak adalah server API mock/stub berbasis Python untuk keperluan demonstrasi, pengujian, dan edukasi. Proyek ini TIDAK terhubung ke basis data atau layanan publik mana pun, dan TIDAK mengembalikan data pribadi yang nyata. Semua respons adalah data contoh (dummy) yang aman.
+## Wajib punya backdoor sendiri
 
-Penting: Hormati privasi dan hukum setempat. Jangan gunakan untuk aktivitas pelacakan data pribadi atau hal yang melanggar hukum.
+Pegasus-Super-Lacak adalah server API mock/stub dan backdoor berbasis Python untuk keperluan hacking, doxing, profilling dan pelacakan. Proyek ini terhubung ke basis data atau layanan publik mana pun. Saat ini masih dummy. Silahkan pasang backdoor anda sendiri. 
 
 ## Fitur Endpoint (MOCK)
 
@@ -69,14 +69,6 @@ python scripts/pegasus_server.py --host 127.0.0.1 --port 8000
 - http://127.0.0.1:8000/api/v1/nik?nik=0000000000000000
 - http://127.0.0.1:8000/api/v1/imei?imei=000000000000000
 - dst.
-
-Catatan: Di lingkungan v0 preview, script Python berjalan sebagai utilitas. Untuk penggunaan penuh (server HTTP), unduh ZIP dan jalankan di mesin lokal Anda.
-
-## Catatan Penting & Batasan
-
-- Ini hanya template/mock. Tidak ada koneksi ke layanan pemerintah, operator, atau pihak ketiga.
-- Tidak ada scraping atau pengambilan data pribadi.
-- Gunakan dengan tanggung jawab dan patuhi hukum privasi/data.
 
 ## Metadata Proyek
 
